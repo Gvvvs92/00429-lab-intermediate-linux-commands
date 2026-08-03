@@ -10,6 +10,11 @@ mkdir -p "$BACKUP_DIR"
 cp -v -a "$BASE_DIR/." "$BACKUP_DIR"
 
 # 3. Create the report log
-echo "test for file " >> "$BASE_DIR"/report.txt
+echo "The winds howl fierce, but mountains know their worth,
+Each gust a lesson, every tremor embraced,
+Through valleys dark, their shadows stretch and guide,
+For nature’s wrath, they hold a truth sublime,
+In silence they withstand, with solid resolve,
+A testament, the heart must stand like stone." >> "$BASE_DIR"/report.txt
 
-#mv -v  "$BASE_DIR"/rep*.txt "$BACKUP_DIR"
+mv -v  "$BASE_DIR"/rep*.txt "$BACKUP_DIR"
